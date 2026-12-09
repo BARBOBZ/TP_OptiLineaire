@@ -1,0 +1,12 @@
+# Environnement virtuel (à recréer sur chaque PC)
+.venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+
+# Réglages PyCharm propres à chaque PC
+.idea/workspace.xml
+
+# Archive de rendu
+*.zip
